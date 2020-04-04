@@ -20,5 +20,8 @@ BOARD_BUILD_SYSTEM_ROOT_IMAGE := true
 BOARD_VENDORIMAGE_PARTITION_SIZE := 471859200
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 
+# Soong namespaces
+PRODUCT_SOONG_NAMESPACES += $(DEVICE_PATH)
+
 # inherit from the proprietary version
 -include vendor/nubia/nx595j/BoardConfigVendor.mk
